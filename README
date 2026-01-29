@@ -1,0 +1,8 @@
+I personally completed this assignment on an Intel Ubuntu VM
+
+To run the program, enter the folder DecisionAndBehavior then:
+
+make
+./main Behavior (for the behavior monster tree)
+./main Learned  (for the learned monster tree)
+make clean

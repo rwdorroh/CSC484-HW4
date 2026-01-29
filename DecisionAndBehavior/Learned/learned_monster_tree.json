@@ -1,0 +1,35 @@
+{
+    "hasSeen": {
+        "0": {
+            "canSee": {
+                "0": {
+                    "distance_binned": {
+                        "FAR": {
+                            "monsterRoom": {
+                                "4": "WANDER",
+                                "7": "WANDER"
+                            }
+                        },
+                        "CLOSE": "WANDER",
+                        "VERY_CLOSE": "WANDER",
+                        "MEDIUM": "WANDER"
+                    }
+                },
+                "1": "SEEK"
+            }
+        },
+        "1": {
+            "canSee": {
+                "0": {
+                    "distance_binned": {
+                        "VERY_CLOSE": "SEEK",
+                        "FAR": "WANDER",
+                        "CLOSE": "WANDER",
+                        "MEDIUM": "SEEK"
+                    }
+                },
+                "1": "SEEK"
+            }
+        }
+    }
+}

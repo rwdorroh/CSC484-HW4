@@ -1,0 +1,16 @@
+IF hasSeen == 0
+  IF canSee == 0
+    IF distance_binned == FAR
+      IF monsterRoom == 4 THEN WANDER
+      IF monsterRoom == 7 THEN WANDER
+    IF distance_binned == CLOSE THEN WANDER
+    IF distance_binned == VERY_CLOSE THEN WANDER
+    IF distance_binned == MEDIUM THEN WANDER
+  IF canSee == 1 THEN SEEK
+IF hasSeen == 1
+  IF canSee == 0
+    IF distance_binned == VERY_CLOSE THEN SEEK
+    IF distance_binned == FAR THEN WANDER
+    IF distance_binned == CLOSE THEN WANDER
+    IF distance_binned == MEDIUM THEN SEEK
+  IF canSee == 1 THEN SEEK

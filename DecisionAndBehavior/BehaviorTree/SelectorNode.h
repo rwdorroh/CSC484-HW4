@@ -1,0 +1,18 @@
+#ifndef SELECTOR_NODE_H
+#define SELECTOR_NODE_H
+
+#include "BehaviorTreeNode.h"
+#include <vector>
+#include <memory>
+
+class SelectorNode : public BehaviorTreeNode {
+private:
+    std::vector<std::shared_ptr<BehaviorTreeNode>> children;
+    size_t current = 0;
+
+public:
+    void addChild(std::shared_ptr<BehaviorTreeNode> node);
+    BTStatus tick() override;
+};
+
+#endif
